@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "0001",
+    "question": "ما هي عاصمة مصر؟",
+    "answers": [
+      {
+        "answer": "الإسكندرية",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "القاهرة",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "الجيزة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "طنطا",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 1
+  },
+  {
+    "id": "0004",
+    "question": "من مؤلف مسرحية 'روميو وجولييت'؟",
+    "answers": [
+      {
+        "answer": "توماس مان",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "وليم شكسبير",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "مارك توين",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "جين أوستن",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 1
+  },
+  {
+    "id": "0005",
+    "question": "ما ناتج 25 + 35؟",
+    "answers": [
+      {
+        "answer": "60",
+        "value": true,
+        "order": 1
+      },
+      {
+        "answer": "55",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "65",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "70",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 1
+  },
+  {
+    "id": "0006",
+    "question": "أي حيوان يُلقب بـ 'ملك الغابة'؟",
+    "answers": [
+      {
+        "answer": "النمر",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الفيل",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الأسد",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "الفهد",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 1
+  },
+  {
+    "id": "0126",
+    "question": "من رسم سقف كنيسة سيستين؟",
+    "answers": [
+      {
+        "answer": "ليوناردو دا فينشي",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "رافائيل",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "مايكل أنجلو",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "دوناتيلو",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0127",
+    "question": "ما هي أكبر بحيرة للمياه العذبة من حيث الحجم؟",
+    "answers": [
+      {
+        "answer": "بحيرة سوبيريور",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "بحيرة بايكال",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "بحيرة فيكتوريا",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "بحيرة تنجانيقا",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0128",
+    "question": "أي كوكب يدور على جانبه؟",
+    "answers": [
+      {
+        "answer": "الزهرة",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "المريخ",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "أورانوس",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "نبتون",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0129",
+    "question": "ما اسم الحيوانات التي تأكل النباتات واللحوم؟",
+    "answers": [
+      {
+        "answer": "عاشبة",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "لاحمة",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "قارتة",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "متحللة",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0130",
+    "question": "من طوّر أول لقاح ناجح ضد شلل الأطفال؟",
+    "answers": [
+      {
+        "answer": "ألكسندر فليمنغ",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "إدوارد جينر",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "جوناس سالك",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "لوي باستور",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0131",
+    "question": "ما هي أكبر غدة في جسم الإنسان؟",
+    "answers": [
+      {
+        "answer": "الغدة الدرقية",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الكبد",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "البنكرياس",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "الغدة الكظرية",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0132",
+    "question": "أي عجيبة من عجائب الدنيا القديمة كانت في الإسكندرية؟",
+    "answers": [
+      {
+        "answer": "تمثال رودس",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "منارة الإسكندرية",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "حدائق بابل المعلقة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "معبد أرتميس",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0133",
+    "question": "ما اسم علم دراسة الوراثة؟",
+    "answers": [
+      {
+        "answer": "علم الوراثة",
+        "value": true,
+        "order": 1
+      },
+      {
+        "answer": "التطور",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "علم الأجنة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "علم التشريح",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0134",
+    "question": "في أي دولة اخترعت الشطرنج؟",
+    "answers": [
+      {
+        "answer": "الصين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "فارس",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الهند",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "العرب",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0135",
+    "question": "ما هو أكثر عنصر كهروسلبي؟",
+    "answers": [
+      {
+        "answer": "الأكسجين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "النيتروجين",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الكلور",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "الفلور",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0136",
+    "question": "من كتب 'دون كيخوته'؟",
+    "answers": [
+      {
+        "answer": "ميجيل دي ثربانتس",
+        "value": true,
+        "order": 1
+      },
+      {
+        "answer": "فيديريكو غارثيا لوركا",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "بابلو نيرودا",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "خورخي لويس بورخيس",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0137",
+    "question": "ما هو العمر التقريبي للأرض؟",
+    "answers": [
+      {
+        "answer": "3.5 مليار سنة",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "4.0 مليار سنة",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "4.5 مليار سنة",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "5.0 مليار سنة",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0138",
+    "question": "أي أداة تقيس الضغط الجوي؟",
+    "answers": [
+      {
+        "answer": "مقياس الحرارة",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "البارومتر",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "مقياس الرطوبة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "مقياس الرياح",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0139",
+    "question": "ما هي أصغر دولة في أمريكا الجنوبية؟",
+    "answers": [
+      {
+        "answer": "أوروغواي",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "غيانا",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "سورينام",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "غيانا الفرنسية",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0140",
+    "question": "من صاغ قوانين الحركة؟",
+    "answers": [
+      {
+        "answer": "غاليليو غاليلي",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "يوهانس كيبلر",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "إسحق نيوتن",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "ألبرت أينشتاين",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0141",
+    "question": "ما اسم عملية انقسام الخلايا؟",
+    "answers": [
+      {
+        "answer": "الانقسام المنصف",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الانقسام المتساوي",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "كلاهما أ و ب",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "الأسموزية",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0142",
+    "question": "أي نهر يتدفق عبر باريس؟",
+    "answers": [
+      {
+        "answer": "الراين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "التايمز",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "السين",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "اللوار",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0143",
+    "question": "ما هو المكون الرئيسي للغاز الطبيعي؟",
+    "answers": [
+      {
+        "answer": "البروبان",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "البوتان",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الإيثان",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "الميثان",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0144",
+    "question": "من رسم لوحة 'غرنيكا'؟",
+    "answers": [
+      {
+        "answer": "سلفادور دالي",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "بابلو بيكاسو",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "خوان ميرو",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "فرانثيسكو غويا",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0145",
+    "question": "ما هي أطول عظمة في جسم الإنسان؟",
+    "answers": [
+      {
+        "answer": "الظنبوب",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الشظية",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "عظم الفخذ",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "عظم العضد",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0146",
+    "question": "أي إمبراطورية كان مركزها في تركيا الحالية؟",
+    "answers": [
+      {
+        "answer": "الإمبراطورية الرومانية",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الإمبراطورية البيزنطية",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الإمبراطورية العثمانية",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "جميع ما سبق",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0147",
+    "question": "ما اسم علم دراسة الطيور؟",
+    "answers": [
+      {
+        "answer": "علم الزواحف",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "علم الطيور",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "علم الحشرات",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "علم الأسماك",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0148",
+    "question": "في أي عام حصلت الهند على استقلالها؟",
+    "answers": [
+      {
+        "answer": "1946",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "1947",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "1948",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "1949",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0149",
+    "question": "ما هو الرمز الكيميائي للحديد؟",
+    "answers": [
+      {
+        "answer": "Ir",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "In",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "Fe",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "Fr",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0150",
+    "question": "من ألّف 'كونشيرتو براندنبورغ'؟",
+    "answers": [
+      {
+        "answer": "باخ",
+        "value": true,
+        "order": 1
+      },
+      {
+        "answer": "هاندل",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "فيفالدي",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "تيليمان",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0151",
+    "question": "ما هي أكبر جزيرة في البحر المتوسط؟",
+    "answers": [
+      {
+        "answer": "سردينيا",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "قبرص",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "صقلية",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "كورسيكا",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0152",
+    "question": "أي نوع إشعاع له أقصر طول موجي؟",
+    "answers": [
+      {
+        "answer": "موجات الراديو",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الضوء المرئي",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الأشعة السينية",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "أشعة غاما",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0153",
+    "question": "ما هي عاصمة كوريا الجنوبية؟",
+    "answers": [
+      {
+        "answer": "بوسان",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "سيول",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "إنتشون",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "دايغو",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0154",
+    "question": "من كتب 'غاتسبي العظيم'؟",
+    "answers": [
+      {
+        "answer": "إرنست همنغواي",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "ف. سكوت فيتزجيرالد",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "جون شتاينبك",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "وليم فوكنر",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0155",
+    "question": "ما اسم الطبقة الخارجية للأرض؟",
+    "answers": [
+      {
+        "answer": "الوشاح",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "اللب",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "القشرة",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "الغلاف الصخري",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0156",
+    "question": "نقص أي فيتامين يسبب الإسقربوط؟",
+    "answers": [
+      {
+        "answer": "فيتامين أ",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "فيتامين ب",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "فيتامين ج",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "فيتامين د",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0157",
+    "question": "ما هو أصغر عدد أولي؟",
+    "answers": [
+      {
+        "answer": "0",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "1",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "2",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "3",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0158",
+    "question": "في أي مدينة يقع مقر الأمم المتحدة؟",
+    "answers": [
+      {
+        "answer": "جنيف",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "باريس",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "لندن",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "نيويورك",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0159",
+    "question": "ما هو أكثر غاز انتشاراً في الغلاف الجوي للأرض؟",
+    "answers": [
+      {
+        "answer": "الأكسجين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "ثاني أكسيد الكربون",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الأرغون",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "النيتروجين",
+        "value": true,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0160",
+    "question": "من اكتشف بنية الحمض النووي؟",
+    "answers": [
+      {
+        "answer": "روزاليند فرانكلين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "واتسون وكريك",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "جريجور مندل",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "ماري كوري",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "0161",
+    "question": "ما هو حد تشاندراسيخار؟",
+    "answers": [
+      {
+        "answer": "أقصى كتلة لنجم قزم أبيض",
+        "value": true,
+        "order": 1
+      },
+      {
+        "answer": "سرعة الضوء في وسط",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "درجة حرارة حرجة للموصلية الفائقة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "أقصى طاقة لفوتون",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0162",
+    "question": "من طوّر مبدأ الشكوك في الفيزياء الكمية؟",
+    "answers": [
+      {
+        "answer": "شرودنغر",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "هايزنبرغ",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "باولي",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "بور",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0163",
+    "question": "ما هو أندر عنصر طبيعي على الأرض؟",
+    "answers": [
+      {
+        "answer": "التكنيتيوم",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الأستاتين",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "الفرانسيوم",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "البروميثيوم",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0164",
+    "question": "في أي رواية تظهر شخصية هولدن كولفيلد؟",
+    "answers": [
+      {
+        "answer": "الجرة الزجاجية",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "حارس الشوفان",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "فراني وزوي",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "تسع قصص",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0165",
+    "question": "ما اسم التأثير الذي يجعل الساعات المتحركة تعمل ببطء؟",
+    "answers": [
+      {
+        "answer": "تأثير دوبلر",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "التأثير الكهروضوئي",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "تمدد الزمن",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "انكماش لورنتز",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0166",
+    "question": "من رسم لوحة 'إصرار الذاكرة'؟",
+    "answers": [
+      {
+        "answer": "رينيه ماغريت",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "سلفادور دالي",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "ماكس إرنست",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "أندريه بريتون",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0167",
+    "question": "ما اسم علم دراسة أصل وتطور الكون؟",
+    "answers": [
+      {
+        "answer": "علم الفلك",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الفيزياء الفلكية",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "علم الكون",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "علم الأحياء الفلكي",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0168",
+    "question": "أي إنزيم يحطم النشا إلى سكريات؟",
+    "answers": [
+      {
+        "answer": "البيبسين",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الليباز",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "الأميليز",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "التريبسين",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "0191",
+    "question": "ما اسم الجسيم الافتراضي الذي يتوسط القوة النووية الضعيفة؟",
+    "answers": [
+      {
+        "answer": "الغلوون",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "الفوتون",
+        "value": false,
+        "order": 2
+      },
+      {
+        "answer": "بوزونات W وZ",
+        "value": true,
+        "order": 3
+      },
+      {
+        "answer": "بوزون هيغز",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 4
+  },
+  {
+    "id": "0192",
+    "question": "في رواية جيمس جويس 'عوليس'، في أي تاريخ تحدث الأحداث؟",
+    "answers": [
+      {
+        "answer": "15 يونيو 1904",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "16 يونيو 1904",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "17 يونيو 1904",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "18 يونيو 1904",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 4
+  },
+  {
+    "id": "0193",
+    "question": "ما اسم الحد حول الثقب الأسود الذي لا يستطيع شيء الهروب منه؟",
+    "answers": [
+      {
+        "answer": "نصف قطر شوارتزشيلد",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "أفق الحدث",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "الكرة المريجة",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "كرة الفوتون",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 4
+  },
+  {
+    "id": "0194",
+    "question": "من أثبت أن هناك عدد لا نهائي من الأعداد الأولية؟",
+    "answers": [
+      {
+        "answer": "فيثاغورس",
+        "value": false,
+        "order": 1
+      },
+      {
+        "answer": "إقليدس",
+        "value": true,
+        "order": 2
+      },
+      {
+        "answer": "أرخميدس",
+        "value": false,
+        "order": 3
+      },
+      {
+        "answer": "إراتوستينس",
+        "value": false,
+        "order": 4
+      }
+    ],
+    "level": 4
+  }
+]

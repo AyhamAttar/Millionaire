@@ -1,0 +1,16 @@
+/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@theme {
+  --color-mil-primary: #284b63;
+  --color-mil-secondary: #346484;
+  --color-mil-accent: #dad7cd;
+  --color-mil-neutral: #3c6e71;
+  --color-mil-text: #353535;
+  --color-mil-warning: #e88307;
+  --color-mil-sucess: #3b8c04;
+}
+
+body {
+  font-family: 'Tajawal', serif;
+}
