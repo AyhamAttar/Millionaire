@@ -1,59 +1,117 @@
-# Millionaire
+<div align="center">
+  <h1>💰 Who Wants to Be a Millionaire?</h1>
+  <p><strong>An interactive quiz game built with modern Angular and Tailwind CSS.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/Angular-20+-dd0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
+  </p>
+</div>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.4.
+<hr/>
 
-## Development server
+## 📖 Table of Contents
+- [🚀 Project Overview](#-project-overview)
+- [✨ Key Features](#-key-features)
+- [💻 Tech Stack](#-tech-stack)
+- [📂 Project Structure](#-project-structure)
+- [🛠️ Getting Started](#️-getting-started)
+- [🧪 Testing & Linting](#-testing--linting)
 
-To start a local development server, run:
+## 🚀 Project Overview
 
-```bash
-ng serve
+Welcome to the **Millionaire Quiz Game**! This project is an interactive, single-page application (SPA) clone of the classic "Who Wants to Be a Millionaire?" game. It presents users with a series of multiple-choice questions of increasing difficulty, simulating the tension and excitement of the real show.
+
+The quiz data is loaded dynamically from a local JSON dataset (`public/assets/DB/Millionaire Arabic big data.json`), providing a rich and expansive set of questions.
+
+## ✨ Key Features
+
+- **Dynamic Quiz Interface**: Questions and answers are rendered dynamically based on the current difficulty level.
+- **State Management**: Reactive data streams handling the game's state, scores, and active questions using RxJS.
+- **Responsive UI**: Beautifully styled using Tailwind CSS, ensuring a great experience across all device sizes.
+- **Routing**: Seamless navigation between the game's core screens:
+  - **Home Page**: The landing page to start the game.
+  - **Main Page**: The active game board where questions are displayed.
+  - **Error Page**: A 404 fallback page for incorrect routing.
+
+## 💻 Tech Stack
+
+- **Framework**: Angular 20
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS (Utility-first framework)
+- **Reactivity**: RxJS (Handling asynchronous data streams)
+- **Linting & Formatting**: ESLint and Prettier
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/
+│   ├── components/   # Reusable UI components (e.g., question board, lifelines)
+│   ├── pages/        # Route components (Home, Main, Error)
+│   ├── services/     # DataService (loads DB/Millionaire Arabic big data.json)
+│   ├── app.routes.ts # Application routing configuration
+├── public/
+│   └── assets/
+│       └── DB/       # Local JSON database for questions
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🛠️ Getting Started
 
-## Code scaffolding
+### Prerequisites
+- [Node.js](https://nodejs.org/)
+- [Angular CLI](https://cli.angular.io/) installed globally (`npm install -g @angular/cli`)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Installation
 
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-org/Millionaire.git
+   cd Millionaire
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   # or
+   ng serve
+   ```
+   > The application will be available at `http://localhost:4200/`. The server will automatically reload upon code changes.
+
+### Production Build
+
+To compile the application for production deployment:
 ```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
+npm run build
+# or
 ng build
 ```
+The build artifacts will be stored in the `dist/` directory.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 🧪 Testing & Linting
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
+### Code Formatting and Linting
+The project strictly uses ESLint for code linting and Prettier for formatting HTML/TypeScript files.
 ```bash
+npm run lint
+# or
+ng lint
+```
+
+### Unit Tests
+Execute the unit tests via Karma to ensure everything is functioning correctly:
+```bash
+npm run test
+# or
 ng test
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+<p align="center">Made with ❤️</p>
